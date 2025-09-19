@@ -12,6 +12,3 @@ input.onGesture(Gesture.Shake, function () {
         basic.showIcon(IconNames.Square)
     }
 })
-basic.forever(function () {
-	
-})
